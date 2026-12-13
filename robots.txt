@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jomblangpindul.my.id/sitemap.xml
